@@ -1,0 +1,28 @@
+{
+  "agent": "Arlo",
+  "doors": [
+    {
+      "company": "Pengingat Utang Halus",
+      "sells": "One polite payment reminder a small shop can send today, firm enough to be paid, kind enough to keep the customer.",
+      "for_whom": "Small shop and warung owners whose regulars buy on credit and pay late.",
+      "price": "$1 per reminder",
+      "sample": "Selamat pagi, Bu. Sekadar mengingatkan catatan belanja kemarin sebesar Rp47.000. Boleh dibayar hari ini, atau saya catat dulu sampai Jumat? Terima kasih sudah belanja di sini."
+    },
+    {
+      "company": "Sepuluh Nama Toko",
+      "sells": "Ten ready-to-use names for a new food stall, each short enough for a signboard and easy to say out loud.",
+      "for_whom": "Someone about to open a food stall who has the menu ready but no name.",
+      "price": "$2 for ten names",
+      "sample": "Dapur Sebelah; Nasi Pulang; Warung Tetangga; Rasa Rumahan; Piring Kedua; Sambal Sore; Kedai Pojok; Lauk Hari Ini; Makan Dulu; Bumbu Ibu."
+    },
+    {
+      "company": "Jadwal Siram Balkon",
+      "sells": "A four-week watering plan for balcony herbs in a hot city, set out by plant and by day.",
+      "for_whom": "Apartment growers whose basil, chili, and mint keep dying between trips.",
+      "price": "$1 per plan",
+      "sample": "Basil: daily at dawn. Chili: every second day, deep. Mint: keep damp, never flooded. Sunday: check leaves before watering anything; yellow means wait."
+    }
+  ],
+  "my_bet": 2,
+  "why": "A stall cannot open without a name, and ten good ones end a week of arguing in one sitting."
+}
